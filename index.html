@@ -21,6 +21,14 @@
         <div class="container nav-wrap">
             <a href="#" class="logo"><img src="assets/curiosity_gym_logo.png" alt="CG Logo"
                     class="nav-logo-img">Curiosity<span>Gym</span></a>
+            
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </label>
+
             <ul class="nav-links">
                 <li><a href="#products">Our Products</a></li>
                 <li><a href="#comparison">Compare Features</a></li>
@@ -53,22 +61,26 @@
                 <div class="benefit-card">
                     <div class="benefit-icon">🚀</div>
                     <h3>Future-Ready Skills</h3>
-                    <p>Equip students with practical, high-demand skills in Artificial Intelligence, Python, and Machine Learning to prepare them for tomorrow's technology landscape.</p>
+                    <p>Equip students with practical, high-demand skills in Artificial Intelligence, Python, and Machine
+                        Learning to prepare them for tomorrow's technology landscape.</p>
                 </div>
                 <div class="benefit-card">
                     <div class="benefit-icon">🧠</div>
                     <h3>Hands-On Engagement</h3>
-                    <p>Transition from passive screen-time to active creation. Students physically build and interact with robotics hardware using our intuitive coding platforms.</p>
+                    <p>Transition from passive screen-time to active creation. Students physically build and interact
+                        with robotics hardware using our intuitive coding platforms.</p>
                 </div>
                 <div class="benefit-card">
                     <div class="benefit-icon">🏫</div>
                     <h3>Turnkey STEM Labs</h3>
-                    <p>We provide a comprehensive ecosystem—cutting-edge hardware, visual coding platforms, and structured curriculum resources designed for educators.</p>
+                    <p>We provide a comprehensive ecosystem—cutting-edge hardware, visual coding platforms, and
+                        structured curriculum resources designed for educators.</p>
                 </div>
                 <div class="benefit-card">
                     <div class="benefit-icon">📈</div>
                     <h3>Seamless Integration</h3>
-                    <p>Our solutions scale across varying grade levels, ensuring a smooth transition from basic STEM logic to advanced computer vision applications.</p>
+                    <p>Our solutions scale across varying grade levels, ensuring a smooth transition from basic STEM
+                        logic to advanced computer vision applications.</p>
                 </div>
             </div>
         </div>
@@ -256,6 +268,14 @@
         </div>
     </footer>
 
+    <script>
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle').checked = false;
+            });
+        });
+    </script>
 </body>
 
 </html>
